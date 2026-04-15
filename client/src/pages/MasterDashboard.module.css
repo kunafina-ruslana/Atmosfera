@@ -1,0 +1,419 @@
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.loading {
+  text-align: center;
+  padding: 50px;
+  color: #999;
+  font-size: 18px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.title {
+  font-size: 32px;
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.masterInfo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  background-color: rgba(205, 170, 125, 0.1);
+  border-radius: 20px;
+  color: #CDAA7D;
+  font-weight: 500;
+}
+
+.dashboardCard {
+  background-color: #1a1a1a;
+  border-radius: 12px;
+  border: 1px solid rgba(205, 170, 125, 0.2);
+  overflow: hidden;
+}
+
+.dateSection {
+    display: flex;
+    justify-content: space-between;
+  padding: 25px;
+  background: linear-gradient(135deg, rgba(205, 170, 125, 0.1) 0%, rgba(205, 170, 125, 0.05) 100%);
+  border-bottom: 1px solid rgba(205, 170, 125, 0.2);
+}
+
+.dateSelector {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 15px;
+}
+
+.dateSelector label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #ccc;
+  font-weight: 500;
+}
+
+.dateInput {
+  padding: 10px 15px;
+  background-color: #222;
+  border: 1px solid #333;
+  border-radius: 8px;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.dateInput:focus {
+  outline: none;
+  border-color: #CDAA7D;
+}
+
+.dateTitle {
+  font-size: 20px;
+  font-weight: bold;
+  color: #CDAA7D;
+  text-transform: capitalize;
+}
+
+.statsBar {
+  display: flex;
+  gap: 20px;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.statCount {
+  font-size: 20px;
+  font-weight: bold;
+  color: #CDAA7D;
+}
+
+.statLabel {
+  font-size: 12px;
+  color: #999;
+}
+
+/* Loading State */
+.loadingState {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 50px;
+  color: #CDAA7D;
+}
+
+.spin {
+  animation: spin 1s linear infinite;
+}
+
+.spinSmall {
+  animation: spin 1s linear infinite;
+  font-size: 14px;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Empty State */
+.emptyState {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.emptyIcon {
+  font-size: 64px;
+  color: #CDAA7D;
+  margin-bottom: 20px;
+  opacity: 0.5;
+}
+
+.emptyState p {
+  color: #999;
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.emptyHint {
+  color: #666;
+  font-size: 14px;
+}
+
+/* Appointments List */
+.appointmentsList {
+  padding: 0;
+}
+
+.appointmentCard {
+  display: flex;
+  border-bottom: 1px solid #333;
+  transition: all 0.3s;
+  background-color: #1a1a1a;
+}
+
+.appointmentCard:hover {
+  background-color: #1f1f1f;
+}
+
+.appointmentTime {
+  width: 120px;
+  padding: 20px;
+  background-color: #222;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-right: 1px solid #333;
+}
+
+.timeBadge {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #CDAA7D;
+  margin-bottom: 8px;
+}
+
+.timeBadge span {
+  font-size: 18px;
+}
+
+.timeOfDay {
+  font-size: 12px;
+  color: #666;
+}
+
+.appointmentContent {
+  flex: 1;
+  padding: 20px;
+}
+
+.appointmentHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.serviceName {
+  font-size: 18px;
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+}
+
+.statusBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.clientInfo {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.clientDetail {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #ccc;
+  font-size: 14px;
+}
+
+.serviceDetails {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 15px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #333;
+  color: #999;
+  font-size: 13px;
+}
+
+.actionButtons {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.actionBtn {
+  padding: 8px 16px;
+  font-size: 13px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.3s;
+}
+
+.actionBtn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.confirmBtn {
+  background-color: #28a745;
+  color: white;
+  border: none;
+}
+
+.confirmBtn:hover:not(:disabled) {
+  background-color: #218838;
+  transform: translateY(-1px);
+}
+
+.completeBtn {
+  background-color: #17a2b8;
+  color: white;
+  border: none;
+}
+
+.completeBtn:hover:not(:disabled) {
+  background-color: #138496;
+  transform: translateY(-1px);
+}
+
+.cancelBtn {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+}
+
+.cancelBtn:hover:not(:disabled) {
+  background-color: #c82333;
+  transform: translateY(-1px);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .container {
+    padding: 20px 15px;
+  }
+
+  .title {
+    font-size: 24px;
+  }
+
+  .masterInfo {
+    font-size: 14px;
+  }
+
+  .dateSection {
+    padding: 20px;
+  }
+
+  .dateTitle {
+    font-size: 16px;
+  }
+
+  .statsBar {
+    padding: 15px 20px;
+  }
+
+  .statCount {
+    font-size: 20px;
+  }
+
+  .appointmentCard {
+    flex-direction: column;
+  }
+
+  .appointmentTime {
+    width: 100%;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 15px 20px;
+    border-right: none;
+    border-bottom: 1px solid #333;
+  }
+
+  .timeBadge {
+    font-size: 16px;
+  }
+
+  .timeBadge span {
+    font-size: 14px;
+  }
+
+  .appointmentContent {
+    padding: 15px;
+  }
+
+  .appointmentHeader {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .serviceName {
+    font-size: 16px;
+  }
+
+  .clientInfo {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .actionButtons {
+    width: 100%;
+  }
+
+  .actionBtn {
+    flex: 1;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .statsBar {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .stat {
+    min-width: 80px;
+  }
+
+  .actionButtons {
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,406 @@
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.title {
+  font-size: 32px;
+  text-align: center;
+  margin-bottom: 30px;
+  color: white;
+}
+
+.success {
+  background-color: rgba(40, 167, 69, 0.1);
+  color: #28a745;
+  padding: 12px;
+  border-radius: 4px;
+  margin-bottom: 20px;
+  text-align: center;
+  border-left: 3px solid #28a745;
+}
+
+.error {
+  background-color: rgba(220, 53, 69, 0.1);
+  color: #dc3545;
+  padding: 12px;
+  border-radius: 4px;
+  margin-bottom: 20px;
+  text-align: center;
+  border-left: 3px solid #dc3545;
+}
+
+/* Tabs */
+.tabs {
+  display: flex;
+  gap: 5px;
+  margin-bottom: 30px;
+  border-bottom: 2px solid #333;
+  flex-wrap: wrap;
+}
+
+.tab {
+  padding: 12px 24px;
+  background: transparent;
+  border: none;
+  color: #999;
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.3s;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-radius: 8px 8px 0 0;
+}
+
+.tab:hover {
+  background: rgba(205, 170, 125, 0.1);
+  color: #CDAA7D;
+}
+
+.tab.active {
+  color: #CDAA7D;
+  border-bottom: 2px solid #CDAA7D;
+  margin-bottom: -2px;
+}
+
+.badge {
+  background-color: #CDAA7D;
+  color: #111;
+  padding: 2px 6px;
+  border-radius: 10px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+/* Profile Form */
+.profileCard {
+  background-color: #1a1a1a;
+  border-radius: 8px;
+  padding: 30px;
+  border: 1px solid rgba(205, 170, 125, 0.2);
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.formGroup label {
+  color: #e0e0e0;
+  font-size: 14px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.formGroup input {
+  padding: 10px 12px;
+  background-color: #222;
+  border: 1px solid #333;
+  border-radius: 4px;
+  color: white;
+  font-size: 14px;
+  transition: all 0.3s;
+}
+
+.formGroup input:focus {
+  outline: none;
+  border-color: #CDAA7D;
+}
+
+.disabledInput {
+  background-color: #2a2a2a !important;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.saveBtn {
+  margin-top: 20px;
+  width: 100%;
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+/* Favorites Grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 25px;
+}
+
+.favoriteCard {
+  background-color: #1a1a1a;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s;
+  border: 1px solid rgba(205, 170, 125, 0.1);
+}
+
+.favoriteCard:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  border-color: rgba(205, 170, 125, 0.3);
+}
+
+.imageWrapper {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+}
+
+.imageWrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s;
+}
+
+.favoriteCard:hover .imageWrapper img {
+  transform: scale(1.05);
+}
+
+.cardContent {
+  padding: 20px;
+}
+
+.cardContent h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: white;
+}
+
+.description {
+  color: #999;
+  font-size: 14px;
+  margin-bottom: 15px;
+  line-height: 1.5;
+}
+
+.cardDetails {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 15px;
+  color: #CDAA7D;
+  font-size: 14px;
+}
+
+.cardDetails span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.cardActions {
+  display: flex;
+  gap: 10px;
+}
+
+.detailsBtn {
+  flex: 1;
+  padding: 8px;
+  font-size: 14px;
+}
+
+.removeBtn {
+  flex: 1;
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+
+.removeBtn:hover {
+  background-color: #c82333;
+  color: white;
+}
+
+/* Appointments */
+.appointmentsList {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.appointmentCard {
+  background-color: #1a1a1a;
+  border-radius: 8px;
+  padding: 20px;
+  border: 1px solid rgba(205, 170, 125, 0.1);
+  transition: all 0.3s;
+}
+
+.appointmentCard:hover {
+  border-color: rgba(205, 170, 125, 0.3);
+}
+
+.appointmentHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.appointmentHeader h3 {
+  font-size: 18px;
+  color: white;
+  margin: 0;
+}
+
+.status {
+  padding: 4px 12px;
+  border-radius: 20px;
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.appointmentDetails {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.detailItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #ccc;
+  font-size: 14px;
+}
+
+.detailItem svg {
+  color: #CDAA7D;
+}
+
+.appointmentActions {
+  margin-top: 10px;
+}
+
+.cancelBtn {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+}
+
+.cancelBtn:hover {
+  background-color: #c82333;
+  color: white;
+}
+
+.pastNotice {
+  margin-top: 10px;
+  text-align: center;
+}
+
+.pastNotice small {
+  color: #999;
+}
+
+/* Empty State */
+.emptyState {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: #1a1a1a;
+  border-radius: 8px;
+}
+
+.emptyIcon {
+  font-size: 64px;
+  color: #CDAA7D;
+  margin-bottom: 20px;
+}
+
+.emptyState p {
+  color: #999;
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.emptyBtn {
+  background: transparent;
+  border: 1px solid #CDAA7D;
+  color: #CDAA7D;
+  padding: 10px 25px;
+}
+
+.emptyBtn:hover {
+  background-color: #CDAA7D;
+  color: black;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .container {
+    padding: 20px 15px;
+  }
+
+  .title {
+    font-size: 28px;
+  }
+
+  .tabs {
+    gap: 0;
+  }
+
+  .tab {
+    flex: 1;
+    justify-content: center;
+    padding: 10px 12px;
+    font-size: 13px;
+  }
+
+  .tab span {
+    display: none;
+  }
+
+  .formGrid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .profileCard {
+    padding: 20px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .appointmentHeader {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .appointmentDetails {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

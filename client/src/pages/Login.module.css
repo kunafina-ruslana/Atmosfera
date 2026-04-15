@@ -1,0 +1,166 @@
+.container {
+  min-height: calc(100vh - 80px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.card {
+  background-color: #1a1a1a;
+  border-radius: 8px;
+  padding: 40px;
+  width: 100%;
+  max-width: 450px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(205, 170, 125, 0.2);
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.header h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+  color: white;
+}
+
+.header p {
+  color: #999;
+  font-size: 14px;
+}
+
+.formGroup {
+  margin-bottom: 20px;
+}
+
+.formGroup label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 500;
+  color: #e0e0e0;
+}
+
+.inputWrapper {
+  position: relative;
+}
+
+.inputIcon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #999;
+  font-size: 18px;
+  pointer-events: none;
+}
+
+.inputWrapper input {
+  width: 100%;
+  padding: 10px 40px 10px 40px;
+  background-color: #222;
+  border: 1px solid #333;
+  border-radius: 4px;
+  font-size: 14px;
+  color: white;
+  transition: border-color 0.3s;
+}
+
+.inputWrapper input:focus {
+  outline: none;
+  border-color: #CDAA7D;
+}
+
+.inputWrapper input::placeholder {
+  color: #666;
+}
+
+.togglePassword {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  padding: 5px;
+  min-width: auto;
+  border: none;
+  color: #999;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: transparent;
+}
+
+.togglePassword:hover {
+  background-color: transparent;
+  color: #CDAA7D;
+}
+
+.loginBtn {
+  width: 100%;
+  margin-top: 10px;
+  padding: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  border: 1px solid #CDAA7D;
+  border-radius: 5px;
+  background-color: transparent;
+  color: #CDAA7D;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.loginBtn:hover {
+  background-color: #CDAA7D;
+  color: #111111;
+}
+
+.error {
+  color: #dc3545;
+  font-size: 14px;
+  margin-bottom: 20px;
+  padding: 10px;
+  background-color: rgba(220, 53, 69, 0.1);
+  border-radius: 4px;
+  text-align: center;
+}
+
+.footer {
+  text-align: center;
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 1px solid #333;
+}
+
+.footer p {
+  color: #999;
+  font-size: 14px;
+}
+
+.footer a {
+  color: #CDAA7D;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.footer a:hover {
+  color: #CDAA7D;
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .card {
+    padding: 30px 20px;
+  }
+  
+  .header h2 {
+    font-size: 28px;
+  }
+  
+  .loginBtn {
+    padding: 10px;
+  }
+}

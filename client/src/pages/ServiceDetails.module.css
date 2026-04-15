@@ -1,0 +1,344 @@
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.loading {
+  text-align: center;
+  padding: 50px;
+  color: #999;
+  font-size: 18px;
+}
+
+.notFound {
+  text-align: center;
+  padding: 50px;
+  color: #dc3545;
+  font-size: 18px;
+  background-color: #1a1a1a;
+  border-radius: 8px;
+}
+
+.backBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+  padding: 8px 16px;
+  background: transparent;
+  border: 1px solid #CDAA7D;
+  color: #CDAA7D;
+  font-size: 14px;
+}
+
+.backBtn:hover {
+  background-color: #CDAA7D;
+  color: black;
+}
+
+.serviceCard {
+  background-color: #1a1a1a;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid rgba(205, 170, 125, 0.2);
+}
+
+.serviceHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 30px 30px 0 30px;
+}
+
+.serviceTitle {
+  font-size: 32px;
+  color: white;
+  margin: 0;
+}
+
+.favoriteBtn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  background: transparent;
+  border: 1px solid #CDAA7D;
+  color: #CDAA7D;
+  transition: all 0.3s;
+}
+
+.favoriteBtn.active {
+  background-color: #dc3545;
+  border-color: #dc3545;
+  color: white;
+}
+
+.favoriteBtn.active:hover {
+  background-color: #c82333;
+}
+
+.favoriteBtn:hover:not(.active) {
+  background-color: rgba(205, 170, 125, 0.1);
+}
+
+.imageWrapper {
+  padding: 20px 30px;
+}
+
+.serviceImage {
+  width: 100%;
+  max-height: 500px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.serviceInfo {
+  padding: 0 30px;
+}
+
+.infoGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  padding: 20px 0;
+  border-top: 1px solid #333;
+  border-bottom: 1px solid #333;
+}
+
+.infoItem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #ccc;
+  font-size: 16px;
+}
+
+.infoItem svg {
+  color: #CDAA7D;
+  font-size: 20px;
+}
+
+.infoItem strong {
+  color: white;
+}
+
+.description {
+  padding: 25px 0;
+}
+
+.description h3 {
+  color: white;
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.description p {
+  color: #ccc;
+  line-height: 1.8;
+  font-size: 16px;
+}
+
+.mastersSection {
+  padding: 0 30px 30px 30px;
+}
+
+.mastersSection h3 {
+  color: white;
+  font-size: 24px;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.mastersGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.masterCard {
+  display: flex;
+  gap: 15px;
+  padding: 15px;
+  background-color: #222;
+  border-radius: 8px;
+  transition: all 0.3s;
+  border: 1px solid #333;
+}
+
+.masterCard:hover {
+  border-color: rgba(205, 170, 125, 0.3);
+}
+
+.masterAvatar {
+  flex-shrink: 0;
+}
+
+.masterAvatar img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.avatarPlaceholder {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background-color: #333;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #CDAA7D;
+  font-size: 30px;
+}
+
+.masterInfo {
+  flex: 1;
+}
+
+.masterInfo h4 {
+  color: white;
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+
+.masterBio {
+  color: #999;
+  font-size: 13px;
+  margin-bottom: 8px;
+  line-height: 1.4;
+}
+
+.masterRating {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #ffc107;
+  font-size: 14px;
+}
+
+.masterRating span {
+  color: #ffc107;
+  font-weight: bold;
+}
+
+.noMasters {
+  text-align: center;
+  padding: 40px;
+  background-color: #222;
+  border-radius: 8px;
+  color: #999;
+}
+
+.bookingSection {
+  padding: 20px 30px 30px 30px;
+  border-top: 1px solid #333;
+}
+
+.bookBtn {
+  width: 100%;
+  padding: 15px;
+  font-size: 18px;
+  font-weight: bold;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  transition: all 0.3s;
+}
+
+.bookBtn:hover {
+  color: white;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .container {
+    padding: 20px 15px;
+  }
+
+  .serviceHeader {
+    padding: 20px 20px 0 20px;
+  }
+
+  .serviceTitle {
+    font-size: 24px;
+  }
+
+  .favoriteBtn {
+    padding: 6px 12px;
+    font-size: 12px;
+  }
+
+  .imageWrapper {
+    padding: 15px 20px;
+  }
+
+  .serviceInfo {
+    padding: 0 20px;
+  }
+
+  .infoGrid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .infoItem {
+    font-size: 14px;
+  }
+
+  .description h3 {
+    font-size: 18px;
+  }
+
+  .description p {
+    font-size: 14px;
+  }
+
+  .mastersSection {
+    padding: 0 20px 20px 20px;
+  }
+
+  .mastersSection h3 {
+    font-size: 20px;
+  }
+
+  .mastersGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .masterCard {
+    padding: 12px;
+  }
+
+  .masterAvatar img,
+  .avatarPlaceholder {
+    width: 60px;
+    height: 60px;
+  }
+
+  .masterInfo h4 {
+    font-size: 16px;
+  }
+
+  .bookingSection {
+    padding: 20px;
+  }
+
+  .bookBtn {
+    padding: 12px;
+    font-size: 16px;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .mastersGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

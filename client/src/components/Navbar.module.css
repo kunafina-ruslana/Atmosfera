@@ -1,0 +1,218 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: rgba(17, 17, 17, 0.95);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(205, 170, 125, 0.2);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 70px;
+  position: relative;
+}
+
+.navLeft {
+  display: flex;
+  gap: 20px;
+  flex: 1;
+}
+
+.navLeft a {
+  text-decoration: none;
+  color: white;
+  font-size: 14px;
+  transition: color 0.3s;
+}
+
+.navLeft a:hover {
+  font-weight: 600;
+  text-decoration: underline;
+  color: #CDAA7D;
+}
+
+.logo {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.logo img {
+  height: 50px;
+  transition: transform 0.3s;
+}
+
+.logo:hover img {
+  transform: scale(1.05);
+}
+
+.navRight {
+  display: flex;
+  gap: 20px;
+  flex: 1;
+  justify-content: flex-end;
+}
+
+.navRight a {
+  text-decoration: none;
+  color: white;
+  font-size: 14px;
+  transition: color 0.3s;
+}
+
+.navRight a:hover {
+  font-weight: 600;
+  text-decoration: underline;
+  color: #CDAA7D;
+}
+
+.logoutBtn {
+  background: none;
+  border: none;
+  padding: 0;
+  font-size: 14px;
+  color: white;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.logoutBtn:hover {
+  background: none;
+  color: #CDAA7D;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.menuToggle {
+  display: none;
+  background: transparent;
+  border: 1px solid #CDAA7D;
+  color: #CDAA7D;
+  padding: 8px 12px;
+  font-size: 20px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.menuToggle:hover {
+  background: #CDAA7D;
+  color: black;
+}
+
+.mobileMenu {
+  position: fixed;
+  top: 70px;
+  left: -100%;
+  width: 100%;
+  height: calc(100vh - 70px);
+  background-color: #111111;
+  transition: left 0.3s ease;
+  z-index: 999;
+  overflow-y: auto;
+}
+
+.mobileMenu.active {
+  left: 0;
+}
+
+.mobileNavLinks {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  gap: 15px;
+}
+
+.mobileNavLinks a {
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+  padding: 12px;
+  border-bottom: 1px solid rgba(205, 170, 125, 0.2);
+  transition: all 0.3s;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.mobileNavLinks a:hover {
+  color: #CDAA7D;
+  padding-left: 20px;
+}
+
+.mobileLogoutBtn {
+  background: none;
+  border: none;
+  text-align: left;
+  font-size: 16px;
+  color: white;
+  cursor: pointer;
+  padding: 12px;
+  border-bottom: 1px solid rgba(205, 170, 125, 0.2);
+  transition: all 0.3s;
+}
+
+.mobileLogoutBtn:hover {
+  color: #CDAA7D;
+  padding-left: 20px;
+  background: none;
+}
+
+/* Десктоп версия */
+@media (min-width: 769px) {
+  .mobileMenu {
+    display: none;
+  }
+}
+
+/* Мобильная версия */
+@media (max-width: 768px) {
+  .container {
+    min-height: 60px;
+  }
+
+  .navLeft {
+    display: none;
+  }
+
+  .navRight {
+    display: none;
+  }
+
+  .logo {
+    position: static;
+    transform: none;
+  }
+
+  .menuToggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .logo img {
+    height: 40px;
+  }
+}
+
+/* Планшеты */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .navLeft {
+    gap: 15px;
+  }
+  
+  .navRight {
+    gap: 15px;
+  }
+  
+  .navLeft a,
+  .navRight a,
+  .logoutBtn {
+    font-size: 13px;
+  }
+}
